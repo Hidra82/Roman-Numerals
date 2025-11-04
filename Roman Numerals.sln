@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "Roman Numerals", "Roman Numerals.pyproj", "{13B842E6-21EB-4FB3-BFB1-D1EA0AD680AE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{13B842E6-21EB-4FB3-BFB1-D1EA0AD680AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{13B842E6-21EB-4FB3-BFB1-D1EA0AD680AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A29EBA0F-FF5A-4D9A-8FC2-1FD6FA02AC5C}
+	EndGlobalSection
+EndGlobal
